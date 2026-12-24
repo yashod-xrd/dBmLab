@@ -2,9 +2,9 @@
 
 **Project dBmLab** is a dark-mode **Huawei E3131 Cell Tower Scanner, Coverage Leaderboard & SMS Dashboard**. It auto-detects Huawei E3131 USB modems in both **Stick Mode** (COM port / AT commands, e.g. `COM12` / `COM13`) and **HiLink Mode** (`192.168.x.x` HTTP API).
 
-![Project dBmLab Dashboard](screenshots/dashboard.png)
+![Project dBmLab Dashboard](screenshots/dashboard.jpeg)
 
-*(Add your blurred screenshot to `screenshots/dashboard.png` before publishing.)*
+*(Blurred dashboard preview.)*
 
 ---
 
@@ -79,7 +79,7 @@ dBmLab/
 │   └── start.bat           # Desktop window launcher (Windows)
 ├── driver/                 # Huawei DataCard Driver (Windows)
 ├── screenshots/
-│   └── dashboard.png       # Blurred dashboard screenshot
+│   └── dashboard.jpeg      # Blurred dashboard screenshot
 ├── requirements.txt
 ├── run.bat                 # Smart Windows launcher (auto-UAC + .venv marker)
 ├── run.sh                  # Linux/macOS launcher
