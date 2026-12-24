@@ -4,7 +4,7 @@
 
 ![Project dBmLab Dashboard](screenshots/dashboard.png)
 
-*(Add your blurred screenshot to `screenshots/dashboard.png` before publishing.)*
+
 
 ---
 
