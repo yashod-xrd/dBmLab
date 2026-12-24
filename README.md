@@ -5,7 +5,8 @@
 ![Project dBmLab Dashboard](screenshots/dashboard.jpeg)
 
 *(Blurred dashboard preview.)*
-
+![Project dBmLab Dashboard](screenshots/dashboard.png)
+![Nearby Tower Scan & SMS](screenshots/scanner.png)
 ---
 
 ## Features
